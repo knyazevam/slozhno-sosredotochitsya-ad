@@ -1,5 +1,79 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
+:root {
+  --main-font:  "IBM Plex Mono";
+  --page-background-image:url(../images/cover-image-dark.png);
+  --page-background-color: #000028 ;
+  --header-title-text-color: #db00ff ;
+  --header-title-shadow-color: #ff0070;
+  --header-text-background-color: #ff0070;
+  --header-text-color: #000028;
+  --header-button-color: #FF0070;
+}
+
+
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: var(--page-background-image) ;
+  background-attachment: fixed;
+  background-position: center;
+  background-color: var(--page-background-color);
+
+
+}
+.header {
+  display: grid;
+  grid-template-columns: 1fr ;
+  grid-template-rows: 1fr 1fr 1fr ;
+  gap: calc(485px - 238px - 192px);
+  padding: 10px ;
+}
+
+.header__theme-menu-button {
+  background-color: transparent;
+  color: var(--header-button-color);
+  font-family: var(--main-font);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  border: 1px solid var(--header-button-color);
+  padding: 5px 13px; 
+  text-transform: lowercase;
+
+}
+
+.header__theme-menu{
+  justify-self: self-end;
+  display: flex;
+  flex-direction: column;
+  
+  margin-top: 65px;
+
+}
+
+.header__title {
+  font-family:  var(--main-font);
+  font-weight: 700;
+  font-size: 116px;
+  line-height: 83%;
+  letter-spacing: 0%;
+  color: var(--header-title-text-color);
+  text-shadow: 4px 4px var(--header-title-shadow-color);
+  grid-row: 2;
+
+}
+.header__text{
+  width: 355px;
+  height: 117px;
+  background-color: var(--header-text-background-color);
+  grid-row: 3;
+  font-family:  var(--main-font);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  color: var(--header-text-color);
+
 }
