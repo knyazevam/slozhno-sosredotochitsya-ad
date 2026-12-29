@@ -16,9 +16,119 @@
     --header-text-background-color: #FF8DCB;
     --header-text-color:#353430;
     --header-button-color: #353430;
-
+    --accent-color:  #353430;
+    --main-block-text-color:#353430;
+    --text-link-focus-color: #353430;
+    --header-button-color-hover: rgba(53, 52, 48, 0.4);
+    --footer-title-shadow: rgba(255, 141, 203, 1);
+    --main-block-title-two-color: rgba(53, 52, 48, 1);
 }
 
+.theme-light .header_decorative_text {
+  display: none;
+}
+/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+
 .theme-light .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: url(../images/cover-image-light.png) ;
+  background-color: #FFF1F7;
+}
+
+.theme-light .decorated-zone::before {
+  border-top: 1px solid #353430;
+  border-right: 1px solid #353430;
+}
+
+.theme-light .decorated-zone::after {
+  border-bottom: 1px solid #353430;
+  border-left: 1px solid #353430;
+}
+
+.theme-light .header__theme-menu-button {
+  color: #353430;
+}
+
+.theme-light .header__theme-menu-button_active {
+  border: 1px solid #353430;
+}
+
+.theme-light .header__theme-menu-button:hover {
+  border-color:  rgba(53, 52, 48, 0.4);
+}
+
+.theme-light .header__theme-menu-button:focus-visible {
+  border-bottom: 1px solid #353430;
+}
+
+.theme-light .header__title {
+  color: #FFC2E6;
+  text-shadow: 4px 4px 0 #FF8DCB;
+}
+
+.theme-light .title-decor {
+  background-color: #FF8DCB;
+  color: #353430;
+}
+
+.theme-light .header_decorative_text {
+    color: #353430;
+}
+
+.theme-light .header_decorative_text::after {
+  background-color: #353430;
+  box-shadow: 0px 0px 4px 2px #353430;  
+}
+
+.theme-light .main {
+  background-color: #FFF1F7;
+}
+
+.theme-light .main__title {
+  color: #353430;
+}
+
+.theme-light .main__block__text {
+  color: #353430;
+}
+
+.theme-light .main__block__title_second {
+  color: rgba(53, 52, 48, 1);
+}
+
+.theme-light .main__block__text a {
+  text-shadow: 2px 1px 0 #FF8DCB;
+}
+
+.theme-light .main__block__text a:focus-visible {
+  outline: 1px #353430  solid;
+}
+
+.theme-light .footer__title {
+  color: #FFC2E6;
+  text-shadow: 2px 2px 0  rgba(255, 141, 203, 1);
+}
+
+.theme-light .footer {
+  background-color: #FFF1F7;
+}
+
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --page-background-image:url(../images/cover-image-light.png);
+    --page-background-color: #FFF1F7;
+    --header-title-text-color: #FFC2E6 ;
+    --header-title-shadow-color: #FF8DCB;
+    --header-text-background-color: #FF8DCB;
+    --header-text-color:#353430;
+    --header-button-color: #353430;
+    --accent-color:  #353430;
+    --main-block-text-color:#353430;
+    --text-link-focus-color: #353430;
+    --header-button-color-hover: rgba(53, 52, 48, 0.4);
+    --footer-title-shadow: rgba(255, 141, 203, 1);
+    --main-block-title-two-color: rgba(53, 52, 48, 1);
+  }
 }
